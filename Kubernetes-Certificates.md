@@ -3,7 +3,7 @@
 ***
 
 ## Topics
-1. Basics (Prerequisite)
+1. Certificate Basics (Prerequisite)
     1. [Cryptography](https://github.com/franklapolito/CertDocs/wiki/Basics:-Cryptography)
     1. [Certificates & Keys](https://github.com/franklapolito/CertDocs/wiki/Basics:-Certificates-&-Keys)
     1. [Domain & Certificates in Kubernetes](https://github.com/franklapolito/CertDocs/wiki/Basics:-Domain-and-Certificates-in-Kubernetes)
