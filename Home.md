@@ -4,7 +4,7 @@
 
 ## Topics
 1. Basics (Prerequisite)
-    1. [Cryptography](https://github.com/franklapolito/CertDocs/wiki/Basics:Cryptography)
+    1. [Cryptography](https://github.com/franklapolito/CertDocs/wiki/Basics:-Cryptography)
     1. Certificates & Keys
     1. Domain
     1. X.509 Certificates (Advanced)
