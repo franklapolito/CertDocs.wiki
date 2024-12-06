@@ -7,7 +7,7 @@
     1. [Cryptography](https://github.com/franklapolito/CertDocs/wiki/Basics:-Cryptography)
     1. [Certificates & Keys](https://github.com/franklapolito/CertDocs/wiki/Basics:-Certificates-&-Keys)
     1. [Domain & Certificates in Kubernetes](https://github.com/franklapolito/CertDocs/wiki/Basics:-Domain-and-Certificates-in-Kubernetes)
-    1. [X.509 Certificates (Advanced)](https://github.com/franklapolito/CertDocs/wiki/Basics:-Certificates-&-Keys)
+    1. [X.509 Certificates (Advanced)](https://github.com/franklapolito/CertDocs/wiki/Basics:-X.509-Certificates-(Advanced))
     1. [Common Conversions (Advanced)](https://github.com/franklapolito/CertDocs/wiki/Basics:-Certificates-&-Keys)
     1. [Adding as Secrets to the Values.yml file (Advanced)](https://github.com/franklapolito/CertDocs/wiki/Basics:-Certificates-&-Keys)
 1. What If I have Questions?
