@@ -2,7 +2,7 @@
 **Cryptography is the practice of developing and using coded algorithms to protect and obscure transmitted information so that it may only be read by those with the permission and ability to decrypt it. Put differently, cryptography obscures communications so that unauthorized parties are unable to access them.**
 
 ### Application: Web Security
-When browsing secure websites, cryptography protects users from eavesdropping and man-in-the-middle (MitM) attacks. ***The Secure Sockets Layer (SSL) and Transport Layer Security (TLS) protocols rely on public key cryptography*** to protect data sent between the web server and client and establish secure communications channels.
+In web applications, cryptography protects users from eavesdropping and man-in-the-middle (MitM) attacks. ***The Secure Sockets Layer (SSL) and Transport Layer Security (TLS) protocols rely on public key cryptography*** to protect data sent between the web server and client and establish secure communications channels.
 
 ![TLS](https://github.com/user-attachments/assets/9f5711f9-4dfd-4e9e-ba03-6e7f4c6d0532)
 
